@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>職前教育簡報：福田工作手冊 Ch.4-6</title>
+    <!-- Reveal.js CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/theme/white.min.css" id="theme">
+    <!-- Tailwind CSS for internal styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --futian-blue: #2c3e50;
+            --futian-green: #27ae60;
+            --futian-light: #ecf0f1;
+            --accent-red: #e74c3c;
+        }
+        
+        body { font-family: 'Noto Sans TC', sans-serif; }
+        
+        .reveal h1, .reveal h2, .reveal h3, .reveal h4, .reveal h5 {
+            font-family: 'Noto Sans TC', sans-serif;
+            text-transform: none;
+        }
+
+        .reveal .slides section {
+            text-align: left;
+        }
+        
+        /* Custom Components */
+        .card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            padding: 20px;
+            margin: 10px;
+            border-left: 5px solid var(--futian-green);
+        }
+        
+        .highlight-box {
+            background: #e8f8f5;
+            color: #0e6251;
+            padding: 15px;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .risk-box {
+            background: #fdedec;
+            color: #922b21;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 5px solid var(--accent-red);
+        }
+
+        .flow-step {
+            background: var(--futian-blue);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 50px;
+            display: inline-block;
+            margin: 5px;
+            font-size: 0.8em;
+        }
+
+        .reveal ul {
+            display: block;
+        }
+        
+        .reveal ul li {
+            margin-bottom: 15px;
+        }
+
+        /* Chart placeholders */
+        .bar-chart {
+            display: flex;
+            align-items: flex-end;
+            height: 200px;
+            gap: 20px;
+        }
+        .bar {
+            width: 50px;
+            background: var(--futian-blue);
+            color: white;
+            text-align: center;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="reveal">
+    <div class="slides">
+
+        <!-- SLIDE 01: 封面 -->
+        <section data-background-gradient="linear-gradient(to bottom right, #2c3e50, #27ae60)">
+            <h1 style="color: white; font-size: 2.5em; text-align: center;">居家長照實務指南</h1>
+            <h3 style="color: #ecf0f1; text-align: center;">個案管理・人身安全・危機應變</h3>
+            <p style="color: #bdc3c7; text-align: center; font-size: 0.8em; margin-top: 50px;">
+                福田工作手冊 Ch.4 - Ch.6 核心職前訓練
+            </p>
+            <div style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 10px; margin-top: 40px; text-align: center;">
+                <p style="color: white; font-style: italic; font-size: 0.9em;">
+                    "踏入個案家門的那一刻，你不僅是照顧者，更是守護他們安全與尊嚴的專業防線。"
+                </p>
+            </div>
+        </section>
+
+        <!-- SLIDE 02: 訓練背景與目標 -->
+        <section>
+            <h2 style="color: var(--futian-blue);">01. 課程總覽：福田的承諾</h2>
+            <div class="grid grid-cols-2 gap-8">
+                <div>
+                    <p class="text-gray-600">讓服務「找得到、看得到、用得到」，確保每一次服務都建立在安全與專業之上。</p>
+                    <div class="card fragment">
+                        <h4 style="color: var(--futian-green);">訓練三大支柱</h4>
+                        <ul style="font-size: 0.8em;">
+                            <li><strong>知識 (Knowledge):</strong> 熟悉個案管理與SOP</li>
+                            <li><strong>態度 (Attitude):</strong> 安全第一，專業倫理</li>
+                            <li><strong>技能 (Skill):</strong> 表單撰寫、系統操作、危機應變</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="flex flex-col justify-center items-center">
+                    <div class="fragment" style="background: #f0f3f4; padding: 20px; border-radius: 100%; width: 250px; height: 250px; display: flex; align-items: center; justify-content: center; text-align: center;">
+                        [圖像概念：<br>福田長照<br>服務導航]
+                    </div>
+                    <p class="text-sm mt-4 text-gray-500">預計時程：120 分鐘</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 03: 開案與收案 -->
+        <section>
+            <h2 style="color: var(--futian-blue);">02. 服務的第一哩路：開案與收案</h2>
+            <p class="text-lg mb-6">從評估到介入，居服員是照護團隊的「前線雷達」。</p>
+            
+            <div class="fragment mb-6">
+                <h4 style="font-size: 0.9em;">開案流程關鍵節點：</h4>
+                <div class="flex items-center">
+                    <span class="flow-step">接獲派案</span>
+                    <span>→</span>
+                    <span class="flow-step">初次訪視(督導)</span>
+                    <span>→</span>
+                    <span class="flow-step" style="background: var(--futian-green);">擬定計畫(居服員參與)</span>
+                    <span>→</span>
+                    <span class="flow-step">服務執行</span>
+                </div>
+            </div>
+
+            <div class="card fragment">
+                <h4 style="font-size: 0.9em;">居服員的 4C 任務</h4>
+                <ul style="font-size: 0.7em;">
+                    <li><strong>Check (確認):</strong> 環境安全與個案身心狀況</li>
+                    <li><strong>Call (回報):</strong> 發現與計畫不符立即回報</li>
+                    <li><strong>Care (照顧):</strong> 執行各項 BA 碼服務</li>
+                    <li><strong>Cooperate (合作):</strong> 與家屬及醫療團隊配合</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- SLIDE 04: 暫停、轉介與結案 -->
+        <section>
+            <h2 style="color: var(--futian-blue);">03. 服務的變動管理</h2>
+            <p class="text-gray-600 text-sm">服務並非一成不變，精準判斷並回報個案動態是我們的職責。</p>
+
+            <table style="font-size: 0.6em; width: 100%; border-collapse: collapse; margin-top: 20px;">
+                <thead>
+                    <tr style="background: var(--futian-blue); color: white;">
+                        <th style="padding: 10px;">狀態</th>
+                        <th style="padding: 10px;">啟動條件 (舉例)</th>
+                        <th style="padding: 10px;">居服員行動</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="fragment">
+                        <td style="border: 1px solid #ddd; padding: 10px; font-weight: bold;">暫停服務</td>
+                        <td style="border: 1px solid #ddd; padding: 10px;">
+                            - 住院治療<br>
+                            - 傳染病隔離<br>
+                            - 家屬暫時自行照顧
+                        </td>
+                        <td style="border: 1px solid #ddd; padding: 10px; color: var(--futian-green);">提前告知督導，暫停排班</td>
+                    </tr>
+                    <tr class="fragment">
+                        <td style="border: 1px solid #ddd; padding: 10px; font-weight: bold;">申請轉介</td>
+                        <td style="border: 1px solid #ddd; padding: 10px;">
+                            - 需求等級改變 (變重/變輕)<br>
+                            - 需醫療/輔具/餐飲資源
+                        </td>
+                        <td style="border: 1px solid #ddd; padding: 10px; color: var(--futian-green);">填寫個案觀察紀錄，建議轉介</td>
+                    </tr>
+                    <tr class="fragment">
+                        <td style="border: 1px solid #ddd; padding: 10px; font-weight: bold; color: var(--accent-red);">結案</td>
+                        <td style="border: 1px solid #ddd; padding: 10px;">
+                            - 個案死亡<br>
+                            - 入住機構<br>
+                            - 遷出服務區
+                        </td>
+                        <td style="border: 1px solid #ddd; padding: 10px; color: var(--futian-green);">完成結案報告，繳回紀錄單</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- SLIDE 05: 服務倫理 -->
+        <section>
+            <h2 style="color: var(--futian-blue);">04. 服務倫理與界線</h2>
+            <div class="grid grid-cols-2 gap-4">
+                <div class="risk-box fragment">
+                    <h4 style="color: #c0392b;">紅燈區 (絕對禁止)</h4>
+                    <ul style="font-size: 0.7em;">
+                        <li>❌ 私下與案家有金錢借貸</li>
+                        <li>❌ 接受貴重禮物或紅包</li>
+                        <li>❌ 銷售非服務內產品 (直銷/保險)</li>
+                        <li>❌ 私下協調換班未經督導同意</li>
+                    </ul>
+                </div>
+                <div class="card fragment" style="border-left-color: var(--futian-green);">
+                    <h4 style="color: var(--futian-green);">綠燈區 (專業表現)</h4>
+                    <ul style="font-size: 0.7em;">
+                        <li>✅ 尊重個案隱私與生活習慣</li>
+                        <li>✅ 維持適當的專業距離</li>
+                        <li>✅ 遇到不合理要求，溫和堅定拒絕並回報</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="highlight-box mt-4 fragment text-center">
+                守住界線，才能長久服務。保護自己，也避免糾紛。
+            </div>
+        </section>
+
+        <!-- SLIDE 06: BA碼解析 -->
+        <section>
+            <h2 style="color: var(--futian-blue);">05. 讀懂你的任務：核心BA碼</h2>
+            <p class="text-sm">做對服務、寫對紀錄，是保障勞資雙方權益的基礎。</p>
+
+            <div class="grid grid-cols-2 gap-4 mt-6">
+                <div class="card fragment">
+                    <h5 style="color: #d35400;">⚠️ 易混淆雷區</h5>
+                    <ul style="font-size: 0.6em;">
+                        <li><strong>BA01 vs BA07:</strong><br>基本身體清潔 vs 協助沐浴洗頭(需完整流程)</li>
+                        <li><strong>BA04 vs BA05:</strong><br>肢體關節活動 vs 協助上下樓梯</li>
+                    </ul>
+                </div>
+                <div class="card fragment">
+                    <h5 style="color: #2980b9;">🔍 BA22 巡視規範</h5>
+                    <ul style="font-size: 0.6em;">
+                        <li><strong>定義：</strong>短時間探視、補水、安全確認。</li>
+                        <li><strong>紅線：</strong>不可執行長時間家務或沐浴卻報巡視。</li>
+                        <li><strong>頻率：</strong>必須依照計畫頻率執行，不可併單。</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="risk-box mt-4 text-center text-sm fragment">
+                嚴禁執行任何醫療侵入性行為 (如抽痰、換藥、打針)！
+            </div>
+        </section>
+
+        <!-- SLIDE 07: 紀錄撰寫 -->
+        <section>
+            <h2 style="color: var(--futian-blue);">06. 紀錄撰寫與仁寶系統</h2>
+            
+            <div class="flex items-center justify-between">
+                <div style="width: 60%">
+                    <ul style="font-size: 0.8em;">
+                        <li class="fragment"><strong>打卡規範：</strong>
+                            <ul>
+                                <li class="text-sm text-gray-600">必須在個案家門口/室內打卡 (GPS定位)。</li>
+                                <li class="text-sm text-gray-600">勿早退、勿遲到，異常需寫說明。</li>
+                            </ul>
+                        </li>
+                        <li class="fragment"><strong>服務紀錄單：</strong>
+                            <ul>
+                                <li class="text-sm text-gray-600">據實填寫，做什麼寫什麼。</li>
+                                <li class="text-sm text-gray-600">異常狀況需具體 (例：今血壓160/90，案主頭暈)。</li>
+                            </ul>
+                        </li>
+                        <li class="fragment"><strong>簽名確認：</strong>
+                            <ul>
+                                <li class="text-sm text-gray-600">務必請案家/案主當面確認後簽名。</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+                <div class="fragment" style="width: 35%; border: 2px dashed #ccc; padding: 10px; text-align: center;">
+                    [圖像：<br>仁寶APP介面截圖<br>正確打卡 vs 異常畫面]
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 08: 風險辨識 -->
+        <section>
+            <h2 style="color: var(--futian-blue);">07. 職場風險辨識</h2>
+            <p>工作環境充滿變數，事前預防勝於事後補救。</p>
+
+            <div style="display: flex; justify-content: space-around; margin-top: 30px;">
+                <div class="fragment text-center">
+                    <div style="font-size: 2em;">🐕</div>
+                    <h4>環境風險</h4>
+                    <p class="text-sm">犬隻咬傷、堆放雜物<br>照明不足、地板濕滑</p>
+                </div>
+                <div class="fragment text-center">
+                    <div style="font-size: 2em;">🦠</div>
+                    <h4>健康風險</h4>
+                    <p class="text-sm">傳染病(疥瘡/TB)<br>化學藥劑暴露</p>
+                </div>
+                <div class="fragment text-center">
+                    <div style="font-size: 2em;">👊</div>
+                    <h4>人際風險</h4>
+                    <p class="text-sm">言語暴力、肢體攻擊<br>性騷擾</p>
+                </div>
+            </div>
+            
+            <div class="card mt-6 fragment">
+                <strong style="color: var(--futian-green);">防護對策：</strong>
+                <span class="text-sm">入案前詳讀個案紀錄、隨時穿戴防護裝備、保持逃生動線暢通。</span>
+            </div>
+        </section>
+
+        <!-- SLIDE 09: 暴力與性騷擾 -->
+        <section>
+            <h2 style="color: var(--futian-blue);">08. 拒絕暴力與性騷擾</h2>
+            <h4 style="color: var(--accent-red);">您的權利：退避權</h4>
+
+            <div class="grid grid-cols-2 gap-6 mt-4">
+                <div>
+                    <h5 class="text-sm font-bold">辨識性騷擾：</h5>
+                    <ul class="text-sm">
+                        <li><strong>言語：</strong>黃色笑話、評論身材、不當邀約。</li>
+                        <li><strong>肢體：</strong>趁機觸摸、襲胸、故意靠近。</li>
+                        <li><strong>視覺：</strong>展示色情圖片、暴露器官。</li>
+                    </ul>
+                </div>
+                <div class="risk-box">
+                    <h5 class="text-sm font-bold">當下應變 SOP：</h5>
+                    <ol class="text-sm">
+                        <li class="fragment"><strong>制止：</strong>嚴肅告知「請停止，我不舒服」。</li>
+                        <li class="fragment"><strong>蒐證：</strong>開啟錄音或尋找證人(若可行)。</li>
+                        <li class="fragment"><strong>撤離：</strong>立即離開現場，確保安全。</li>
+                        <li class="fragment"><strong>通報：</strong>回報督導，啟動性騷擾申訴流程。</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 10: 輔具與職災 -->
+        <section>
+            <h2 style="color: var(--futian-blue);">09. 零職災防線：正確使用輔具</h2>
+            <p>腰背不受傷的秘密，在於聰明借力而非蠻力。</p>
+
+            <div class="flex justify-center gap-4 mt-6">
+                <div class="card fragment" style="flex: 1;">
+                    <h4>移位帶/滑板</h4>
+                    <p class="text-sm">當個案無法自行支撐時使用。<br>原則：水平移動用滑板，垂直抓握用移位帶。</p>
+                </div>
+                <div class="card fragment" style="flex: 1;">
+                    <h4>護腰帶</h4>
+                    <p class="text-sm">操作高負荷動作時穿戴。<br>注意：休息時應放鬆，避免核心肌群萎縮。</p>
+                </div>
+            </div>
+
+            <div class="highlight-box mt-6 fragment">
+                <strong>人體工學口訣：</strong>
+                靠近個案、放低重心、使用大腿肌肉、避免腰部扭轉。
+            </div>
+        </section>
+
+        <!-- SLIDE 11: 異常事件通報 -->
+        <section>
+            <h2 style="color: var(--futian-blue);">10. 當意外來敲門：異常事件通報</h2>
+            <p>不怕一萬，只怕萬一；沉著應對是化險為夷的關鍵。</p>
+
+            <div class="mt-6">
+                <div class="fragment flex items-center mb-4">
+                    <div style="background: #e74c3c; color: white; padding: 10px; border-radius: 5px; width: 120px; text-align: center;">緊急事件</div>
+                    <div class="ml-4 text-sm">
+                        <strong>立即通報 (30分鐘內)</strong><br>
+                        個案走失、跌倒受傷、自殺傾向、重大暴力、火災。
+                    </div>
+                </div>
+                <div class="fragment flex items-center mb-4">
+                    <div style="background: #f39c12; color: white; padding: 10px; border-radius: 5px; width: 120px; text-align: center;">中度事件</div>
+                    <div class="ml-4 text-sm">
+                        <strong>當日回報 (24小時內)</strong><br>
+                        個案身體不適(非急症)、家屬抱怨、紀錄填寫錯誤。
+                    </div>
+                </div>
+                <div class="fragment flex items-center">
+                    <div style="background: #3498db; color: white; padding: 10px; border-radius: 5px; width: 120px; text-align: center;">輕度事件</div>
+                    <div class="ml-4 text-sm">
+                        <strong>週會/督導會議回報</strong><br>
+                        輔具輕微損壞、耗材申請、一般服務建議。
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 12: 醫療急症 -->
+        <section>
+            <h2 style="color: var(--futian-blue);">11. 醫療急症應變 SOP</h2>
+            
+            <div class="grid grid-cols-3 gap-4 text-center mt-6">
+                <div class="card fragment">
+                    <div style="font-size: 2em; color: #c0392b;">🔥</div>
+                    <h5>生命徵象異常</h5>
+                    <p class="text-xs text-left">高燒、低血壓、意識不清。<br>→ 停止服務，協助臥床，通知家屬/119。</p>
+                </div>
+                <div class="card fragment">
+                    <div style="font-size: 2em; color: #d35400;">🍖</div>
+                    <h5>異物梗塞</h5>
+                    <p class="text-xs text-left">表情痛苦、無法發聲。<br>→ 立即執行哈姆立克法，直到異物排出或失去意識(CPR)。</p>
+                </div>
+                <div class="card fragment">
+                    <div style="font-size: 2em; color: #2980b9;">⚡</div>
+                    <h5>癲癇發作</h5>
+                    <p class="text-xs text-left">全身抽搐。<br>→ 保護頭部，移開危險物，側臥保持呼吸道，<strong>勿塞異物入口</strong>。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 13: 跌倒處理 -->
+        <section>
+            <h2 style="color: var(--futian-blue);">12. 跌倒與外傷處理</h2>
+            <div class="risk-box text-center text-xl font-bold mb-6">
+                個案跌倒時，千萬不要急著拉他起來！
+            </div>
+
+            <div class="fragment relative border-l-4 border-gray-400 ml-6 pl-6">
+                <div class="mb-4">
+                    <strong>Step 1: 評估意識與外傷</strong>
+                    <p class="text-sm text-gray-600">呼叫個案，確認有無意識？有無明顯骨折或出血？</p>
+                </div>
+                <div class="mb-4">
+                    <strong>Step 2: 判斷處置</strong>
+                    <p class="text-sm text-gray-600">
+                        - 意識不清/劇痛/骨折變形 → <strong>打 119</strong>，勿移動。<br>
+                        - 意識清醒/無大礙 → 協助檢查，緩慢扶起(需兩人或輔具)。
+                    </p>
+                </div>
+                <div>
+                    <strong>Step 3: 通報與紀錄</strong>
+                    <p class="text-sm text-gray-600">通知家屬與督導，詳細記錄事發經過、處置與個案狀況。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 14: 交通與其他意外 -->
+        <section>
+            <h2 style="color: var(--futian-blue);">13. 交通事故與職災</h2>
+            
+            <div class="grid grid-cols-2 gap-8">
+                <div>
+                    <h4>轉場車禍處理：</h4>
+                    <ol class="text-sm space-y-2">
+                        <li><strong>報警 (110)：</strong>保留現場，索取報案三聯單。</li>
+                        <li><strong>就醫 (119)：</strong>若受傷務必就醫，取得診斷證明。</li>
+                        <li><strong>通報：</strong>通知機構協助調班。</li>
+                        <li><strong>職災認定：</strong>通勤途中(無私人繞路)視為職災。</li>
+                    </ol>
+                </div>
+                <div class="card fragment">
+                    <h4>個案走失協尋</h4>
+                    <ul class="text-sm">
+                        <li>確認失蹤時間與穿著。</li>
+                        <li>搜尋附近常去地點。</li>
+                        <li>通知家屬報警協尋。</li>
+                        <li>機構啟動協尋網絡。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 15: 新人輔導 -->
+        <section>
+            <h2 style="color: var(--futian-blue);">14. 新人輔導機制 (Mentorship)</h2>
+            <p>你的成長路上不會孤單，資深學長姐帶你飛。</p>
+
+            <div class="flex items-center justify-center mt-6">
+                <div class="card text-center" style="width: 300px;">
+                    <h5 style="color: var(--futian-blue);">第一個月：雙人實習</h5>
+                    <p class="text-xs">資深居服員帶領，現場示範與指導。</p>
+                </div>
+                <span style="font-size: 2em; margin: 0 20px;">➡</span>
+                <div class="card text-center" style="width: 300px;">
+                    <h5 style="color: var(--futian-green);">第二個月：獨立/督導</h5>
+                    <p class="text-xs">嘗試獨立作業，督導不定期抽查輔導。</p>
+                </div>
+                <span style="font-size: 2em; margin: 0 20px;">➡</span>
+                <div class="card text-center" style="width: 300px;">
+                    <h5 style="color: #d35400;">第三個月：考核轉正</h5>
+                    <p class="text-xs">技術總驗收，成為正式夥伴。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 16: 考核標準 -->
+        <section>
+            <h2 style="color: var(--futian-blue);">15. 考核標準與技術稽核</h2>
+            
+            <div class="grid grid-cols-2 gap-6">
+                <div>
+                    <h4 class="text-lg font-bold mb-2">試用期考核指標 (70分及格)</h4>
+                    <ul class="text-sm space-y-2">
+                        <li><strong>專業服務 (40%)：</strong>BA碼操作正確性、輔具使用。</li>
+                        <li><strong>工作態度 (30%)：</strong>出勤狀況、配合度、服裝儀容。</li>
+                        <li><strong>行政配合 (30%)：</strong>打卡準確率、紀錄單完整性、異常回報時效。</li>
+                    </ul>
+                </div>
+                <div class="card fragment">
+                    <h4 class="text-lg font-bold text-center mb-2">獎懲機制概要</h4>
+                    <table class="w-full text-xs">
+                        <tr class="border-b">
+                            <td class="p-2 font-bold text-green-700">嘉獎/記功</td>
+                            <td class="p-2">案家讚譽、緊急事件處置得宜、年度全勤。</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 font-bold text-red-700">申誡/記過</td>
+                            <td class="p-2">無故曠職、服務紀錄造假、違反倫理守則、遭有效客訴。</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 17: 總結 -->
+        <section data-background-color="#f0f3f4">
+            <h2 style="color: var(--futian-blue);">16. 結語與行動承諾</h2>
+            
+            <div class="card text-center p-8 mt-8">
+                <h3 style="color: var(--futian-green); font-weight: bold;">Safety First</h3>
+                <p class="text-xl my-4">沒有任何一次服務比你的安全更重要！</p>
+                <p class="text-gray-600">遇到困難，立刻停下、退避、通報。<br>福田團隊永遠是你最堅強的後盾。</p>
+            </div>
+
+            <div class="flex justify-center mt-8 gap-4">
+                <div class="text-sm text-gray-500">
+                    📝 填寫課後問卷
+                </div>
+                <div class="text-sm text-gray-500">
+                    ✍️ 簽署職前訓練檢核表
+                </div>
+            </div>
+        </section>
+
+    </div>
+</div>
+
+<!-- Reveal.js Script -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.js"></script>
+<script>
+    Reveal.initialize({
+        controls: true,
+        progress: true,
+        center: true,
+        hash: true,
+        transition: 'slide', // none/fade/slide/convex/concave/zoom
+        
+        // Learn more about plugins: https://revealjs.com/plugins/
+        dependencies: []
+    });
+</script>
+
+</body>
+</html>
